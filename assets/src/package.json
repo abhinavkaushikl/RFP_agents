@@ -1,0 +1,8 @@
+{
+  "name": "rfp-agents-readme-assets",
+  "private": true,
+  "devDependencies": {
+    "@fontsource/space-grotesk": "^5.2.5",
+    "@fontsource/jetbrains-mono": "^5.2.6"
+  }
+}
